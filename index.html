@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tunggu Waktunya</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(to bottom,#6ec6ff,#bfe8ff);
+height:100vh;
+}
+
+/* AWAN */
+.cloud{
+position:absolute;
+background:white;
+border-radius:100px;
+opacity:.8;
+}
+
+.cloud:before,
+.cloud:after{
+content:"";
+position:absolute;
+background:white;
+border-radius:50%;
+}
+
+.cloud1{
+width:140px;
+height:50px;
+top:15%;
+left:-200px;
+animation:cloudMove 30s linear infinite;
+}
+
+.cloud1:before{
+width:60px;
+height:60px;
+top:-25px;
+left:20px;
+}
+
+.cloud1:after{
+width:70px;
+height:70px;
+top:-30px;
+right:20px;
+}
+
+.cloud2{
+width:180px;
+height:60px;
+top:35%;
+left:-250px;
+animation:cloudMove 45s linear infinite;
+}
+
+.cloud2:before{
+width:70px;
+height:70px;
+top:-30px;
+left:30px;
+}
+
+.cloud2:after{
+width:80px;
+height:80px;
+top:-35px;
+right:25px;
+}
+
+@keyframes cloudMove{
+from{
+transform:translateX(0);
+}
+to{
+transform:translateX(1600px);
+}
+}
+
+/* HALAMAN AWAL */
+#start{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+position:relative;
+z-index:2;
+}
+
+.title{
+font-size:2.5rem;
+color:white;
+font-weight:bold;
+text-shadow:0 0 20px rgba(255,255,255,.8);
+margin-bottom:40px;
+text-align:center;
+padding:20px;
+}
+
+.btns{
+position:relative;
+width:100%;
+height:250px;
+}
+
+button{
+border:none;
+cursor:pointer;
+padding:15px 35px;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+transition:.3s;
+}
+
+#waitBtn{
+background:white;
+color:#2196f3;
+box-shadow:0 0 25px rgba(255,255,255,.8);
+}
+
+#giveUpBtn{
+position:absolute;
+left:55%;
+top:0;
+background:#1b5eaa;
+color:white;
+}
+
+#waitBtn:hover{
+transform:scale(1.05);
+}
+
+/* HALAMAN BUKU */
+#bookPage{
+display:none;
+height:100vh;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to bottom,#87ceeb,#dff4ff);
+padding:20px;
+}
+
+.book{
+width:90%;
+max-width:700px;
+background:#fffef5;
+padding:50px;
+border-radius:15px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+position:relative;
+animation:openBook 1s ease;
+}
+
+.book:before{
+content:"";
+position:absolute;
+left:50%;
+top:0;
+width:4px;
+height:100%;
+background:#ddd;
+}
+
+@keyframes openBook{
+from{
+transform:scale(.7) rotateY(-40deg);
+opacity:0;
+}
+to{
+transform:scale(1) rotateY(0);
+opacity:1;
+}
+}
+
+.message{
+font-size:1.3rem;
+line-height:2;
+color:#444;
+text-align:center;
+}
+
+.signature{
+margin-top:40px;
+text-align:right;
+font-style:italic;
+color:#2196f3;
+font-size:1.1rem;
+}
+
+.heart{
+position:absolute;
+font-size:24px;
+animation:float 5s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-500px);
+opacity:0;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+
+<div id="start">
+<h1 class="title">
+☁️ Kalau emang mau pergi, pilih aja.<br>
+Tapi kalau masih mau bertahan...
+</h1>
+
+<div class="btns">
+<center>
+<button id="waitBtn">💙 Tunggu Waktunya</button>
+</center>
+
+<button id="giveUpBtn">Nyerah</button>
+</div>
+</div>
+
+<div id="bookPage">
+<div class="book">
+<div class="message">
+<p>
+Yang ngajarin lu ngomong "<b>lu ga pantes</b>" siape?
+</p>
+
+<br>
+
+<p>
+Hah?
+</p>
+
+<br>
+
+<p>
+Lu tuh cantik.
+</p>
+
+<p>
+Lu tuh baik.
+</p>
+
+<p>
+Siape bilang lu ga pantes?
+</p>
+
+<p>
+Lu lebih dari yang lu kira.
+</p>
+
+<p>
+Kadang orang lain cuma liat sebagian dari diri lu,
+tapi ada orang yang ngeliat seluruh perjuangan lu.
+</p>
+
+<p>
+Dan buat gua...
+lu ga pernah jadi orang yang harus ngerasa kurang.
+</p>
+
+<br>
+
+<p>
+Lu mau nunggu?
+</p>
+
+<p>
+Gua tungguin.
+</p>
+
+<p>
+Aman kok.
+</p>
+
+<p>
+Ga bakal pindah.
+</p>
+
+<p>
+Ni hati juga masih di tempat yang sama.
+</p>
+
+<br>
+
+<p>
+☁️💙
+</p>
+
+<p>
+Sampai waktunya tiba,
+langit ini bakal tetap nyimpen tempat buat lu.
+</p>
+</div>
+
+<div class="signature">
+— seseorang yang masih nungguin ☁️
+</div>
+</div>
+</div>
+
+<script>
+const btn=document.getElementById("giveUpBtn");
+let scale=1;
+
+btn.addEventListener("mouseover",moveBtn);
+btn.addEventListener("click",moveBtn);
+
+function moveBtn(){
+const maxX=window.innerWidth-120;
+const maxY=window.innerHeight-80;
+
+btn.style.left=Math.random()*maxX+"px";
+btn.style.top=Math.random()*maxY+"px";
+
+scale-=0.08;
+if(scale<0.2) scale=0.2;
+
+btn.style.transform=`scale(${scale})`;
+}
+
+document.getElementById("waitBtn").onclick=()=>{
+document.getElementById("start").style.display="none";
+document.getElementById("bookPage").style.display="flex";
+
+for(let i=0;i<25;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💙";
+heart.style.left=Math.random()*100+"vw";
+heart.style.bottom="-50px";
+heart.style.animationDuration=(3+Math.random()*4)+"s";
+document.body.appendChild(heart);
+}
+}
+</script>
+
+</body>
+</html>
